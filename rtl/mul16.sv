@@ -49,6 +49,7 @@ module mul16 #(
     // ---------- Datapath ----------
     always_comb begin
         if (mplier[0]) tong = acc + mcand;
+        else           tong = acc;
     end
 
     always_ff @(posedge clk) begin
