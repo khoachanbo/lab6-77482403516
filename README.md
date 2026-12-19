@@ -1,4 +1,4 @@
-# Bộ nhân mul16 – Lab 6 – <Họ tên>, <MSSV>
+# Bộ nhân mul16 – Lab 6 – <nguyen anh khoa>, <77482403516>
 
 Repo `lab6-<MSSV>`: Lab 6 (tổng hợp, place and route, DRC/LVS bằng OpenLane 2 + SKY130), độc lập với các lab trước. Đặc tả: `doc/dac-ta.md`.
 
